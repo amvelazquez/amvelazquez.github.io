@@ -23,4 +23,4 @@ fundamentals and data analysis for Political Science. [Syllabus & course materia
 
 <h3>  Teaching Tools </h3> 
 
-[Interactive Comparative Advantage Tool](https://amvelazquez.shinyapps.io/comp_adv/)
+[Interactive Comparative Advantage Tool](https://amvelazquez.shinyapps.io/comp_adv/){:target="_blank" rel="noopener noreferrer"}
