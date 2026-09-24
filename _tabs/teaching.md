@@ -10,7 +10,7 @@ order: 3
 * **Introduction to Python** *(G)*, Summer 2024
 
 Led graduate-level Python workshop, integrating lectures and labs on programming
-fundamentals and data analysis for Political Science. [Syllabus & course materials](https://github.com/amvelazquez/PythonCamp2024)
+fundamentals and data analysis for Political Science. [Syllabus & course materials](https://github.com/amvelazquez/PythonCamp2024){:target="_blank" rel="noopener noreferrer"}
 
 <h3> Teaching Assistant </h3> 
 
