@@ -8,8 +8,8 @@ permalink: /about/
 order: 0
 ---
 
-Welcome! I study international and comparative political economy, with a regional focus on Latin America. Broadly, I examine who has the authority to shape a society’s place in the global economy and how citizens, firms, and governments respond when that authority is contested. My research investigates how globalization and international economic and geopolitical pressures reshape political authority, and how struggles over sovereignty and legitimacy shape the politics of foreign investment, trade, and territorial control.
+Welcome! I study international and comparative political economy, with a regional focus on Latin America. My research examines how international politics reshapes political authority within states, and how domestic struggles over authority shape engagement with the international system. I examine these dynamics through the perspectives of citizens, firms, and governments, focusing on how sovereignty, legitimacy, and territorial control shape the politics of foreign investment, international trade, and the governance of commodities and natural resources.
 
-To answer these questions, I combine quantitative and computational methods, including survey experiments, geospatial analysis, and text analysis, with qualitative evidence from fieldwork. Across projects, I examine how international economic integration and geopolitical pressures reshape political authority, public opinion, and institutions.
+I draw from a broad toolkit, combining survey experiments, formal theory, geospatial and text analysis, and fieldwork to investigate who gets to make collective decisions, whose interests those decisions serve, and when that right to decide is accepted or challenged.
 
 I am currently a Ph.D. candidate in Political Science at Washington University in St. Louis.

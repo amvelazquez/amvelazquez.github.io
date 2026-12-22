@@ -25,7 +25,7 @@ order: 2
 
   <li>
     <strong>The War of the Triple Alliance and the Gendered Reshaping of Paraguayan Society</strong><br>
-    (with Alex Avery). Revise & Resubmit at <em>Conflict Management and Peace Science</em>
+    (with Alex Avery). Conditionally Accepted at <em>Conflict Management and Peace Science</em>
 
     <details>
       <summary>Abstract</summary>
